@@ -100,7 +100,7 @@ def _(load_system_metrics, mo, sys):
     current_filename = "current_metrics.csv"
 
     if sys.platform == "emscripten":
-        from pyodide.http import open_url  # ty: ignore[unresolved-import]
+        from pyodide.http import open_url  # ty: ignore[import-not-found]
 
         reference_url = notebook_location / "public" / reference_filename
         current_url = notebook_location / "public" / current_filename

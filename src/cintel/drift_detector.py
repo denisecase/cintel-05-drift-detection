@@ -65,8 +65,8 @@ import logging
 from pathlib import Path
 from typing import Final
 
-from datafun_toolkit.logger import get_logger, log_header, log_path
 import polars as pl
+from privacy_logger.logger import get_logger, log_header, log_path
 
 from cintel.utils_stats import compare_error_rates
 from cintel.utils_system import compute_drift_summary, load_system_metrics

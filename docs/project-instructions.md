@@ -1,18 +1,16 @@
 # Project Instructions
 
+Use with the [EPIC Workflows](https://professional-analytics.github.io/epic/).
+If your machine is not ready, complete [Setup](https://professional-analytics.github.io/setup/) first.
+
 ## Goal
 
 Apply **baseline comparison and drift detection**
 to investigate changes in system behavior.
 
-## A. Set Up Machine
+## Explore the Example Project
 
-Complete [Workflow A: Set Up Machine](https://denisecase.github.io/pro-analytics-02/workflow-a-set-up-machine/)
-if your machine is not ready.
-
-## B. Explore Example Project
-
-Follow [Workflow B: Explore Example Project](https://denisecase.github.io/pro-analytics-02/workflow-b-explore-example-project/).
+Follow [E. Explore](https://professional-analytics.github.io/epic/explore/).
 
 Explore how the example:
 
@@ -25,34 +23,23 @@ Explore how the example:
 Consider how the selected metrics and thresholds
 affect the interpretation of system change.
 
-## C. Start New Project
+## Perform a First Technical Modification
 
-Follow [Workflow C: Start New Project](https://denisecase.github.io/pro-analytics-02/workflow-c-start-new-project/).
+Follow [P. Perform](https://professional-analytics.github.io/epic/perform/).
 
 IMPORTANT: New repository name:
 **cintel-05-drift-detection-custom**.
 
 VERIFY: You have completed git add-commit-push to GitHub at least twice.
 
-## D. Apply Skills
-
-Follow [Workflow D: Apply Skills](https://denisecase.github.io/pro-analytics-02/workflow-d-apply-skills/).
-
-**Your problem:** Determine whether an increase
-in errors reflects increased workload
-or a change in service reliability.
-
-You may use the example reference and current datasets
-or choose two comparable datasets from another scenario.
-
-### Progression 1. Your Project Works Like the Example
+### Your Project Works Like the Example
 
 Ensure your new custom project runs like the example.
 
 Verify that key files have been updated to use **your GitHub account** and
 the **new custom repository name**.
 
-### Progression 2. Make a Technical Modification
+### Make a Technical Modification
 
 Change one drift threshold.
 
@@ -61,7 +48,16 @@ the corresponding drift flag changes.
 
 Explain the effect of your modification.
 
-### Progression 3. Apply to a New Problem
+## Implement a Custom Project (Using These Techniques)
+
+Follow [I. Implement](https://professional-analytics.github.io/epic/implement/).
+
+**Your problem:** Determine whether an increase
+in errors reflects increased workload
+or a change in service reliability.
+
+You may use the example reference and current datasets
+or choose two comparable datasets from another scenario.
 
 Investigate changes in service reliability,
 not just changes in raw activity counts.
@@ -76,9 +72,9 @@ not just changes in raw activity counts.
 Distinguish observed differences from evidence
 of meaningful or persistent drift.
 
-## E. Finalize Project
+## Communicate Results Professionally
 
-Follow [Workflow E: Finalize Project](https://denisecase.github.io/pro-analytics-02/workflow-e-finalize/).
+Follow [C. Communicate](https://professional-analytics.github.io/epic/communicate/).
 
 Use `docs/index.md` to report:
 
@@ -100,7 +96,7 @@ Include a clickable link to your repository and artifacts.
 - [ ] pyproject.toml `name` has been changed to use **your custom repository name**.
 - [ ] The `src/cintel` folder reflects your authorship and custom work.
 - [ ] All necessary commands are provided and work successfully.
-- [ ] Links to the Professional Python Guide (pro-analytics-02) remain unchanged.
+- [ ] Links to the EPIC Workflows remain unchanged.
 - [ ] Commit history shows **at least** the git add-commit-push history required in the instructions.
 
 ---
